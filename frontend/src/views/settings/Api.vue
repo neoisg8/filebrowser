@@ -86,7 +86,7 @@ import Errors from "@/views/Errors.vue";
 import SettingsTable from "@/components/ui/Table.vue";
 import ActivityViewerButton from "@/components/settings/ActivityViewerButton.vue";
 import FloatingActionButton from "@/components/ui/controls/FloatingActionButton.vue";
-import { activityViewerPresets } from "@/utils/activity/activityViewerLink.js";
+import { activityViewerPresets } from "@/utils/activity/activityViewerLink.ts";
 import { eventBus } from "@/store/eventBus.ts";
 
 export default {
