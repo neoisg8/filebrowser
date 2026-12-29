@@ -1196,7 +1196,6 @@
       "tableView": "Tabel",
       "exportCsv": "Export CSV",
       "webSession": "Sesiune web",
-      "actorToken": "Tokenul actorului",
       "affectedToken": "Tokenul afectat",
       "activityOverTime": "Evoluția activității în timp",
       "activityOverTimeBy": "Evoluția activității în timp, după {subject}",

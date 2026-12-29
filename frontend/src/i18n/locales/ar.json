@@ -1196,7 +1196,6 @@
       "tableView": "جدول",
       "exportCsv": "تصدير ملف CSV",
       "webSession": "جلسة عبر الإنترنت",
-      "actorToken": "رمز الممثل",
       "affectedToken": "الرمز المتأثر",
       "activityOverTime": "النشاط على مدار الوقت",
       "activityOverTimeBy": "النشاط على مدار الوقت حسب {subject}",
